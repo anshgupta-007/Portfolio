@@ -1,12 +1,31 @@
-# Ansh Gupta · Portfolio
+# Ansh Gupta · Developer Portfolio
 
-A React and Vite portfolio with work experience, selected projects, skills, and contact information.
+[View the live portfolio](https://portfolio-six-murex-12.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/anshgupta007/) · [LeetCode](https://leetcode.com/u/_CodeNova_)
 
-## Run locally
+I'm a full-stack developer currently freelancing with Handshake AI after internships at Samsung Research Institute and ShoutRank. This site highlights my work in web development, Android engineering, and AI model evaluation.
+
+## Featured projects
+
+| Project | Description | Links |
+| --- | --- | --- |
+| Shodh-a-Code | A competitive programming platform with multi-language submissions, test-case feedback, and live rankings. I contributed as a code tester. | [Source](https://github.com/anshgupta-007/Shodh-Code-Platform) |
+| LNMIIT Internship Portal | Students can apply for summer internships, faculty can post projects, and administrators can manage applications. | [Source](https://github.com/anshgupta-007/LUSIP-Internship-Portal) · [Live site](https://lusip.lnmiit.ac.in/) |
+| StudyNotion | An online learning platform where instructors publish courses and students browse and enroll in them. | [Source](https://github.com/anshgupta-007/StudyFinal) · [Live site](https://study-final.vercel.app/) |
+| Gym Website | A fitness site for finding exercises by body part. | [Source](https://github.com/anshgupta-007/GYM) · [Live site](https://gym-mwebsite.vercel.app/) |
+
+## Run the portfolio locally
+
+The site uses React, Vite, and CSS. Install Node.js and npm, then run these commands.
 
 ```sh
+git clone https://github.com/anshgupta-007/Portfolio.git
+cd Portfolio
 npm ci
 npm run dev
 ```
 
-Open the URL printed by Vite. To create and preview a production build, run `npm run build` and then `npm run preview`.
+Open the local URL printed by Vite. To preview the production build locally, run `npm run build` followed by `npm run preview`.
+
+## Edit portfolio content
+
+Update project links, experience, technical skills, and contact details in [`src/constants/index.js`](src/constants/index.js).
