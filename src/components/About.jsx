@@ -1,62 +1,40 @@
-import React from "react";
-import Tilt from "react-tilt";
-import { motion } from "framer-motion";
+import { FiBookOpen } from "react-icons/fi";
 
-import { styles } from "../styles";
-import { services } from "../constants";
-import { SectionWrapper } from "../hoc";
-import { fadeIn, textVariant } from "../utils/motion";
+import { skillGroups } from "../constants";
 
-const ServiceCard = ({ index, title, icon }) => (
-  <Tilt className='xs:w-[250px] w-full'>
-    <motion.div
-      variants={fadeIn("right", "spring", index * 0.5, 0.75)}
-      className='w-full green-pink-gradient p-[1px] rounded-[20px] shadow-card'
-    >
-      <div
-        options={{
-          max: 45,
-          scale: 1,
-          speed: 450,
-        }}
-        className='bg-tertiary rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col'
-      >
-        <img
-          src={icon}
-          alt='web-development'
-          className='w-16 h-16 object-contain'
-        />
-
-        <h3 className='text-white text-[20px] font-bold text-center'>
-          {title}
-        </h3>
-      </div>
-    </motion.div>
-  </Tilt>
-);
-
-const About = () => {
+export default function About() {
   return (
-    <>
-      <motion.div variants={textVariant()}>
-        <p className={styles.sectionSubText}>Introduction</p>
-        <h2 className={styles.sectionHeadText}>Overview.</h2>
-      </motion.div>
-
-      <motion.p
-        variants={fadeIn("", "", 0.1, 1)}
-        className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
-      >
-        A driven Computer Science student with expertise in web development, specializing in ReactJS and NodeJS. I excel at building scalable, user- friendly applications and tackling complex problems. Passionate about applying my skills to real-world projects, I aim to contribute to innovative, collaborative, and impactful team solutions.
-      </motion.p>
-
-      <div className='mt-20 flex flex-wrap gap-10'>
-        {services.map((service, index) => (
-          <ServiceCard key={service.title} index={index} {...service} />
-        ))}
+    <section className="section-band" id="about" aria-labelledby="about-title">
+      <div className="container section-split about-inner">
+        <div className="about-copy">
+          <h2 id="about-title">About<span>.</span></h2>
+          <p>
+            I’m a full-stack developer interested in backend engineering and competitive programming.
+            My projects include a coding contest platform and an internship portal for LNMIIT.
+          </p>
+          <div className="education">
+            <span className="education-icon"><FiBookOpen aria-hidden="true" /></span>
+            <div>
+              <h3>LNMIIT, Jaipur</h3>
+              <p>B.Tech in Communication and Computer Engineering</p>
+              <p>2022–2026</p>
+            </div>
+          </div>
+        </div>
+        <div className="skills">
+          <h3>Technical skills</h3>
+          <div className="skill-groups">
+            {skillGroups.map(({ name, skills }) => (
+              <div key={name}>
+                <h4>{name}</h4>
+                <ul className="tags" aria-label={name}>
+                  {skills.map((skill) => <li key={skill}>{skill}</li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
-    </>
+    </section>
   );
-};
-
-export default SectionWrapper(About, "about");
+}

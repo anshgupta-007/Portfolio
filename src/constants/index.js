@@ -1,268 +1,110 @@
-import {
-  mobile,
-  backend,
-  creator,
-  web,
-  javascript,
-  typescript,
-  html,
-  css,
-  reactjs,
-  redux,
-  tailwind,
-  nodejs,
-  mongodb,
-  git,
-  figma,
-  docker,
-  meta,
-  starbucks,
-  tesla,
-  shopify,
-  carrent,
-  jobit,
-  tripguide,
-  threejs,
-} from "../assets";
+import lusip from "../assets/lusip.jpg";
+import studyNotion from "../assets/study-notion.jpg";
+import gymWebsite from "../assets/gym-website.jpg";
 
-export const navLinks = [
-  {
-    id: "about",
-    title: "About",
-  },
-  {
-    id: "project",
-    title: "Projects",
-  },
-  {
-    id: "contact",
-    title: "Contact",
-  },
-];
+export const profile = {
+  email: "anshguptahoney@gmail.com",
+  github: "https://github.com/anshgupta-007",
+  linkedin: "https://www.linkedin.com/in/anshgupta007/",
+  leetcode: "https://leetcode.com/u/_CodeNova_",
+};
 
-const services = [
+export const experiences = [
   {
-    title: "Frontend Developer",
-    icon: web,
-  },
-  {
-    title: "Data Structures & Algorithms",
-    icon: mobile,
-  },
-  {
-    title: "Backend Developer",
-    icon: backend,
-  },
-  {
-    title: "Deep Learning",
-    icon: creator,
-  },
-];
-
-const technologies = [
-  {
-    name: "HTML 5",
-    icon: html,
-  },
-  {
-    name: "CSS 3",
-    icon: css,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
-  },
-  {
-    name: "TypeScript",
-    icon: typescript,
-  },
-  {
-    name: "React JS",
-    icon: reactjs,
-  },
-  {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
-    name: "Tailwind CSS",
-    icon: tailwind,
-  },
-  {
-    name: "Node JS",
-    icon: nodejs,
-  },
-  {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
-    icon: git,
-  },
-  {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
-    icon: docker,
-  },
-];
-
-const experiences = [
-  {
-    title: "React.js Developer",
-    company_name: "Starbucks",
-    icon: starbucks,
-    iconBg: "#383E56",
-    date: "March 2020 - April 2021",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "React Native Developer",
-    company_name: "Tesla",
-    icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Web Developer",
-    company_name: "Shopify",
-    icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-  {
-    title: "Full stack Developer",
-    company_name: "Meta",
-    icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
-    points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
-    ],
-  },
-];
-
-const testimonials = [
-  {
-    testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
-  },
-  {
-    testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
-  },
-  {
-    testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
-  },
-];
-
-const projects = [
-  {
-    name: "BookingAllocationSystem",
+    company: "Handshake AI",
+    role: "AI Training Contributor (Freelance)",
+    detail: "Remote",
+    period: "Jul 2026 – Present",
     description:
-      "The user developed a dual-role project management system for faculty and students, incorporating secure JWT authentication for over 100 users. They automated email notifications using Email JS, reducing communication delays by 40% and achieving 85% faster booking confirmations. Additionally, they optimized MongoDB queries, improving data retrieval times by 25%",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mySQL",
-        color: "green-text-gradient",
-      },
-      {
-        name: "express.js",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: carrent,
-    source_code_link: "https://github.com/anshgupta-007/LUSIP",
-    demo_link: "https://lusip.lnmiit.ac.in"
+      "Design software engineering tasks to evaluate large language models. Run each task across multiple models and review the generated code for correctness.",
+    initials: "H",
+    brand: "handshake",
+    current: true,
   },
   {
-    name: "StudyNotion (EdTech Platform)",
+    company: "Samsung Research Institute",
+    role: "Software Development Engineer Intern",
+    detail: "Noida, Uttar Pradesh",
+    period: "Jan – Jun 2026",
     description:
-      "StudyNotion is a dynamic EdTech platform designed for seamless online learning. It offers course creation, management, and interactive learning tools for educators and students, combining user-friendly design with powerful educational features.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "mongoDB",
-        color: "green-text-gradient",
-      },
-      {
-        name: "node.js",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: jobit,
-    source_code_link: "https://github.com/anshgupta-007/StudyFinal",
-    demo_link: "https://study-final.vercel.app/",
+      "Built a Java service layer for Android that saved the engineering team 20+ hours a week. Created an XML interface to run and inspect device API tests.",
+    initials: "S",
+    brand: "samsung",
+  },
+  {
+    company: "ShoutRank",
+    role: "Full Stack Developer Intern",
+    detail: "Remote",
+    period: "Jun – Aug 2025",
+    description:
+      "Built 20+ REST APIs in Node.js and Express for job listings and company questionnaires. Added JWT authentication, real-time notifications, and in-app chat using WebSockets.",
+    initials: "SR",
+    brand: "shoutrank",
+  },
+];
+
+export const featuredProject = {
+  name: "Shodh-a-Code",
+  role: "Code Tester",
+  description:
+    "A competitive programming platform with coding contests, live rankings, and test-case feedback for Java, Python, C++, and JavaScript submissions.",
+  tags: ["React", "TypeScript", "Spring Boot", "Docker"],
+  source: `${profile.github}/Shodh-Code-Platform`,
+};
+
+export const projects = [
+  {
+    name: "LNMIIT Internship Portal",
+    description:
+      "A portal for students to apply, faculty to post projects, and administrators to manage applications for LNMIIT’s summer internship program.",
+    tags: ["React", "Express", "MySQL"],
+    image: lusip,
+    source: `${profile.github}/LUSIP-Internship-Portal`,
+    demo: "https://lusip.lnmiit.ac.in/",
+  },
+  {
+    name: "StudyNotion",
+    description:
+      "An online learning platform where instructors create courses and students browse and learn from them.",
+    tags: ["React", "Node.js", "MongoDB"],
+    image: studyNotion,
+    source: `${profile.github}/StudyFinal`,
+    demo: "https://study-final.vercel.app/",
   },
   {
     name: "Gym Website",
     description:
-      "Sign Language Detection is an AI-powered system that recognizes and interprets hand gestures to translate sign language into text or speech, enabling effective communication between hearing-impaired individuals and others.",
-    tags: [
-      {
-        name: "YOLO",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Computer Vision",
-        color: "green-text-gradient",
-      },
-      {
-        name: "OpenCV",
-        color: "pink-text-gradient",
-      },
-    ],
-    image: tripguide,
-    source_code_link: "https://github.com/anshgupta-007/GYMwebsite",
-    demo_link: "gym-mwebsite.vercel.app/",
+      "A fitness website for browsing exercises and finding workouts by body part.",
+    tags: ["React", "Material UI"],
+    image: gymWebsite,
+    source: `${profile.github}/GYM`,
+    demo: "https://gym-mwebsite.vercel.app/",
   },
 ];
 
-export { services, technologies, experiences, testimonials, projects };
+export const skillGroups = [
+  {
+    name: "Languages",
+    skills: ["Java", "C++", "C", "JavaScript", "TypeScript", "SQL", "HTML", "CSS"],
+  },
+  {
+    name: "Frameworks & platforms",
+    skills: ["React", "Node.js", "Express", "Spring Boot", "Spring MVC", "Android SDK"],
+  },
+  {
+    name: "Databases",
+    skills: ["MySQL", "PostgreSQL", "MongoDB", "Redis"],
+  },
+  {
+    name: "APIs & architecture",
+    skills: ["REST APIs", "WebSockets", "Microservices", "JWT", "OAuth 2.0", "RBAC"],
+  },
+  {
+    name: "Developer tools",
+    skills: ["Git", "Docker", "Linux", "Postman", "Gradle", "Android Studio"],
+  },
+  {
+    name: "AI & language models",
+    skills: ["LLM evaluation", "Prompt engineering", "Code review"],
+  },
+];

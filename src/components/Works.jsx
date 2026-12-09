@@ -1,114 +1,83 @@
-import React from "react";
-import Tilt from "react-tilt";
-import { motion } from "framer-motion";
+import { FaGithub } from "react-icons/fa";
+import { FiArrowUpRight, FiCheck, FiTerminal } from "react-icons/fi";
 
-import { styles } from "../styles";
-import { github } from "../assets";
-import demo from "../assets/demo.png"
-import { SectionWrapper } from "../hoc";
-import { projects } from "../constants";
-import { fadeIn, textVariant } from "../utils/motion";
+import { featuredProject, profile, projects } from "../constants";
 
-const ProjectCard = ({
-  index,
-  name,
-  description,
-  tags,
-  image,
-  source_code_link,
-  demo_link,
-}) => {
+function Tags({ tags }) {
   return (
-    <motion.div variants={fadeIn("up", "spring", index * 0.5, 0.75)}>
-      <Tilt
-        options={{
-          max: 45,
-          scale: 1,
-          speed: 450,
-        }}
-        className='bg-tertiary p-5 rounded-2xl sm:w-[360px] w-full'
-      >
-        <div className='relative w-full h-[230px]'>
-          <img
-            src={image}
-            alt='project_image'
-            className='w-full h-full object-cover rounded-2xl'
-          />
-
-<div className='absolute inset-0 gap-1 flex justify-end m-3 card-img_hover'>
-  {/* GitHub Icon (Always Visible) */}
-  <div
-    onClick={() => window.open(source_code_link, "_blank")}
-    className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
-  >
-    <img
-      src={github}
-      alt='source code'
-      className='w-1/2 h-1/2 object-contain'
-    />
-  </div>
-
-  {/* Demo Icon (Visible Only If demo_link Exists) */}
-  {demo_link && (
-    <div
-      onClick={() => window.open(demo_link, "_blank")}
-      className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
-    >
-      <img
-        src={demo}
-        alt='demo'
-        className='w-1/2 h-1/2 object-contain'
-      />
-    </div>
-  )}
-</div>
-
-        </div>
-
-        <div className='mt-5'>
-          <h3 className='text-white font-bold text-[24px]'>{name}</h3>
-          <p className='mt-2 text-secondary text-[14px]'>{description}</p>
-        </div>
-
-        <div className='mt-4 flex flex-wrap gap-2'>
-          {tags.map((tag) => (
-            <p
-              key={`${name}-${tag.name}`}
-              className={`text-[14px] ${tag.color}`}
-            >
-              #{tag.name}
-            </p>
-          ))}
-        </div>
-      </Tilt>
-    </motion.div>
+    <ul className="tags" aria-label="Technologies">
+      {tags.map((tag) => <li key={tag}>{tag}</li>)}
+    </ul>
   );
-};
+}
 
-const Works = () => {
+function CodePreview() {
   return (
-    <>
-      <motion.div variants={textVariant()}>
-        <p className={`${styles.sectionSubText} `}>My work</p>
-        <h2 className={`${styles.sectionHeadText}`}>Projects.</h2>
-      </motion.div>
+    <div className="code-visual" aria-hidden="true">
+      <div className="terminal">
+        <div className="terminal-bar">
+          <div className="terminal-dots"><i /><i /><i /></div>
+          <span><FiTerminal /> solution.py</span>
+        </div>
+        <div className="terminal-code">
+          <div><span className="line-number">1</span><b>def</b> <em>solve</em>(numbers):</div>
+          <div><span className="line-number">2</span><span className="line-indent"><b>return</b> sum(numbers)</span></div>
+          <div><span className="line-number">3</span></div>
+          <div><span className="line-number">4</span><b>assert</b> solve([<strong>1</strong>, <strong>2</strong>, <strong>3</strong>]) == <strong>6</strong></div>
+        </div>
+        <div className="terminal-result"><FiCheck /> Sample test passed</div>
+      </div>
+    </div>
+  );
+}
 
-      <div className='w-full flex'>
-        <motion.p
-          variants={fadeIn("", "", 0.1, 1)}
-          className='mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]'
-        >
-          Following projects showcases my skills and experience through real-world examples of my work. Each project is briefly described with links to code repositories. It reflects my ability to solve complex problems, work with different technologies, and manage projects effectively.
-        </motion.p>
+export default function Works() {
+  const { name, role, description, tags, source } = featuredProject;
+
+  return (
+    <section className="container section-space" id="project" aria-labelledby="projects-title">
+      <div className="section-heading">
+        <h2 id="projects-title">Projects<span>.</span></h2>
+        <a className="text-link" href={profile.github} target="_blank" rel="noreferrer">
+          More on GitHub <FiArrowUpRight aria-hidden="true" />
+        </a>
       </div>
 
-      <div className='mt-20 flex flex-wrap gap-7'>
-        {projects.map((project, index) => (
-          <ProjectCard key={`project-${index}`} index={index} {...project} />
+      <article className="featured-project">
+        <div className="featured-copy">
+          <p className="eyebrow">{role}</p>
+          <h3>{name}</h3>
+          <p className="project-description">{description}</p>
+          <Tags tags={tags} />
+          <a className="button button-dark" href={source} target="_blank" rel="noreferrer">
+            <FaGithub aria-hidden="true" /> View on GitHub <FiArrowUpRight aria-hidden="true" />
+          </a>
+        </div>
+        <CodePreview />
+      </article>
+
+      <div className="project-grid">
+        {projects.map((project) => (
+          <article className="project-card" key={project.source}>
+            <div className="project-thumbnail">
+              <img src={project.image} alt="" loading="lazy" />
+            </div>
+            <div className="project-copy">
+              <h3>{project.name}</h3>
+              <p className="project-description">{project.description}</p>
+              <Tags tags={project.tags} />
+              <div className="project-links">
+                <a className="text-link" href={project.source} target="_blank" rel="noreferrer" aria-label={`${project.name} source code`}>
+                  <FaGithub aria-hidden="true" /> Code
+                </a>
+                <a className="text-link" href={project.demo} target="_blank" rel="noreferrer" aria-label={`${project.name} live site`}>
+                  Live site <FiArrowUpRight aria-hidden="true" />
+                </a>
+              </div>
+            </div>
+          </article>
         ))}
       </div>
-    </>
+    </section>
   );
-};
-
-export default SectionWrapper(Works, "project");
+}

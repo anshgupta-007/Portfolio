@@ -1,73 +1,45 @@
-import { useEffect, useRef } from "react";
-import Typed from "typed.js";
-import { motion } from "framer-motion";
+import { FaGithub, FaLinkedinIn } from "react-icons/fa";
+import { FiArrowDown, FiCode, FiMapPin } from "react-icons/fi";
+import { SiLeetcode } from "react-icons/si";
 
-import { styles } from "../styles";
-import { ComputersCanvas } from "./canvas";
+import portrait from "../assets/ansh-gupta.jpg";
+import { profile } from "../constants";
 
-const Hero = () => {
-  const typedRef = useRef(null);
-
-  useEffect(() => {
-    // Initialize Typed.js
-    const typed = new Typed(typedRef.current, {
-      strings: [
-        "Frontend Developer",
-        "Backend Developer"
-      ],
-      loop: true,
-      typeSpeed: 100,
-      backSpeed: 80,
-      backDelay: 1000,
-    });
-
-    // Clean up Typed.js instance on component unmount
-    return () => {
-      typed.destroy();
-    };
-  }, []);
-
+export default function Hero() {
   return (
-    <section className={`relative w-full h-screen mx-auto`}>
-      <div
-        className={`absolute inset-0 top-[120px] max-w-7xl mx-auto ${styles.paddingX} flex flex-row items-start gap-5`}
-      >
-        <div className="flex flex-col justify-center items-center mt-5">
-          <div className="w-5 h-5 rounded-full bg-[#915EFF]" />
-          <div className="w-1 sm:h-80 h-40 violet-gradient" />
-        </div>
+    <section className="container hero" id="top" aria-labelledby="hero-title">
+      <div className="hero-copy">
+        <p className="eyebrow"><span className="eyebrow-line" aria-hidden="true" /> Full-stack developer</p>
+        <h1 id="hero-title">Ansh <span>Gupta</span></h1>
+        <p className="hero-intro">
+          I build web applications with React and Node.js. I currently freelance with Handshake AI.
+        </p>
 
-        <div>
-          <h1 className={`${styles.heroHeadText} text-white`}>
-            Hi, I'm <span className="text-[#915EFF]">Ansh</span>
-          </h1>
-          <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            I am a <span ref={typedRef}></span>
-          </p>
+        <div className="hero-actions">
+          <a className="button button-primary" href="#project">
+            View projects <FiArrowDown aria-hidden="true" />
+          </a>
+          <div className="social-links" role="group" aria-label="Profiles">
+            <a href={profile.github} aria-label="GitHub" target="_blank" rel="noreferrer">
+              <FaGithub aria-hidden="true" />
+            </a>
+            <a href={profile.linkedin} aria-label="LinkedIn" target="_blank" rel="noreferrer">
+              <FaLinkedinIn aria-hidden="true" />
+            </a>
+            <a href={profile.leetcode} aria-label="LeetCode" target="_blank" rel="noreferrer">
+              <SiLeetcode aria-hidden="true" />
+            </a>
+          </div>
         </div>
+        <p className="hero-location"><FiMapPin aria-hidden="true" /> Kanpur, India</p>
       </div>
 
-      <ComputersCanvas />
-
-      <div className="absolute xs:bottom-10 bottom-32 w-full flex justify-center items-center">
-        <a href="#about">
-          <div className="w-[35px] h-[64px] rounded-3xl border-4 border-secondary flex justify-center items-start p-2">
-            <motion.div
-              animate={{
-                y: [0, 24, 0],
-              }}
-              transition={{
-                duration: 1.5,
-                repeat: Infinity,
-                repeatType: "loop",
-              }}
-              className="w-3 h-3 rounded-full bg-secondary mb-1"
-            />
-          </div>
-        </a>
+      <div className="portrait-frame">
+        <div className="portrait-mat">
+          <img src={portrait} alt="Ansh Gupta" width="460" height="460" fetchPriority="high" />
+        </div>
+        <span className="portrait-code" aria-hidden="true"><FiCode /></span>
       </div>
     </section>
   );
-};
-
-export default Hero;
+}
