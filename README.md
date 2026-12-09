@@ -8,7 +8,7 @@ I'm a full-stack developer currently freelancing with Handshake AI after interns
 
 | Project | Description | Links |
 | --- | --- | --- |
-| Shodh-a-Code | A competitive programming platform with multi-language submissions, test-case feedback, and live rankings. I contributed as a code tester. | [Source](https://github.com/anshgupta-007/Shodh-Code-Platform) |
+| CodeTest - Coding Platform | A coding contest platform with browser-based solutions, multi-language judging, sample and hidden test cases, and live leaderboards. I contributed as a code tester. | [Source](https://github.com/anshgupta-007/Code-Contest-Platform-CodeTest) · [Live site](https://codetest-anshgupta.vercel.app/) |
 | LNMIIT Internship Portal | Students can apply for summer internships, faculty can post projects, and administrators can manage applications. | [Source](https://github.com/anshgupta-007/LUSIP-Internship-Portal) · [Live site](https://lusip.lnmiit.ac.in/) |
 | StudyNotion | An online learning platform where instructors publish courses and students browse and enroll in them. | [Source](https://github.com/anshgupta-007/StudyFinal) · [Live site](https://study-final.vercel.app/) |
 | Gym Website | A fitness site for finding exercises by body part. | [Source](https://github.com/anshgupta-007/GYM) · [Live site](https://gym-mwebsite.vercel.app/) |

@@ -422,6 +422,8 @@ h2 {
   color: #fff;
 }
 
+.featured-actions { display: flex; flex-wrap: wrap; gap: 0 12px; }
+
 .button-dark:hover { background: #ffffff2a; }
 .button-dark:focus-visible { outline-color: #dbcaff; }
 

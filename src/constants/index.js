@@ -44,12 +44,13 @@ export const experiences = [
 ];
 
 export const featuredProject = {
-  name: "Shodh-a-Code",
+  name: "CodeTest - Coding Platform",
   role: "Code Tester",
   description:
-    "A competitive programming platform with coding contests, live rankings, and test-case feedback for Java, Python, C++, and JavaScript submissions.",
+    "A coding contest platform with browser-based solutions, Java, Python, C++, and JavaScript judging, sample and hidden test cases, and live leaderboards.",
   tags: ["React", "TypeScript", "Spring Boot", "Docker"],
-  source: `${profile.github}/Shodh-Code-Platform`,
+  source: `${profile.github}/Code-Contest-Platform-CodeTest`,
+  demo: "https://codetest-anshgupta.vercel.app/",
 };
 
 export const projects = [

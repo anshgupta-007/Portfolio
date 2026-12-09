@@ -32,7 +32,7 @@ function CodePreview() {
 }
 
 export default function Works() {
-  const { name, role, description, tags, source } = featuredProject;
+  const { name, role, description, tags, source, demo } = featuredProject;
 
   return (
     <section className="container section-space" id="project" aria-labelledby="projects-title">
@@ -49,9 +49,14 @@ export default function Works() {
           <h3>{name}</h3>
           <p className="project-description">{description}</p>
           <Tags tags={tags} />
-          <a className="button button-dark" href={source} target="_blank" rel="noreferrer">
-            <FaGithub aria-hidden="true" /> View on GitHub <FiArrowUpRight aria-hidden="true" />
-          </a>
+          <div className="featured-actions">
+            <a className="button button-dark" href={source} target="_blank" rel="noreferrer">
+              <FaGithub aria-hidden="true" /> Source code <FiArrowUpRight aria-hidden="true" />
+            </a>
+            <a className="button button-dark" href={demo} target="_blank" rel="noreferrer">
+              Live site <FiArrowUpRight aria-hidden="true" />
+            </a>
+          </div>
         </div>
         <CodePreview />
       </article>
