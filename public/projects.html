@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selected GitHub Projects | Ansh Gupta</title>
+  <meta name="description" content="See the source code and live sites for the LNMIIT Internship Portal, StudyNotion, and CodeTest.">
+  <meta property="og:title" content="Selected GitHub Projects | Ansh Gupta">
+  <meta property="og:description" content="Three projects with screenshots, GitHub source code, and live sites.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://portfolio-six-murex-12.vercel.app/project-codetest.jpg">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #142135; background: #f0f4f9; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(1180px, 100% - 48px); margin: 0 auto; }
+    .header { padding: 56px 0 34px; }
+    .portfolio { color: #2454a0; font-size: .94rem; font-weight: 650; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    h1 { margin: 13px 0 0; font-size: clamp(2.35rem, 5vw, 4.35rem); line-height: 1.02; letter-spacing: -.06em; }
+    .projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding-bottom: 56px; }
+    article { display: flex; flex-direction: column; min-width: 0; overflow: hidden; background: #fff; border: 1px solid #d3dce9; border-radius: 16px; }
+    article img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: cover; background: #e5ecf5; border-bottom: 1px solid #d3dce9; }
+    .copy { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+    h2 { margin: 0 0 8px; font-size: 1.35rem; letter-spacing: -.03em; }
+    p { margin: 0 0 18px; color: #344965; font-size: .97rem; line-height: 1.55; }
+    .actions { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .actions a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; color: #164584; border: 1px solid #a8b9d0; border-radius: 8px; font-size: .87rem; font-weight: 700; text-decoration: none; }
+    .actions a:hover { background: #ebf2fd; }
+    .actions a.live { color: white; background: #194f9e; border-color: #194f9e; }
+    .actions a.live:hover { background: #113b77; }
+    a:focus-visible { outline: 3px solid #da6316; outline-offset: 3px; }
+    @media (max-width: 900px) {
+      .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 580px) {
+      main { width: calc(100% - 32px); }
+      .header { padding: 32px 0 24px; }
+      .projects { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="header">
+      <a class="portfolio" href="/">Ansh Gupta’s portfolio</a>
+      <h1>Selected GitHub Projects</h1>
+    </header>
+    <section class="projects" aria-label="Projects">
+      <article aria-labelledby="lusip">
+        <img src="/project-lusip.jpg" alt="LNMIIT’s LUSIP website with project and results links">
+        <div class="copy">
+          <h2 id="lusip">LNMIIT Internship Portal</h2>
+          <p>A summer internship portal that served 500+ users. Students apply, faculty manage projects, and admins oversee applications.</p>
+          <div class="actions">
+            <a href="https://github.com/anshgupta-007/LUSIP-Internship-Portal">View source on GitHub</a>
+            <a class="live" href="https://lusip.lnmiit.ac.in/">Open live site</a>
+          </div>
+        </div>
+      </article>
+      <article aria-labelledby="studynotion">
+        <img src="/project-studynotion.jpg" alt="StudyNotion website with its online coding courses">
+        <div class="copy">
+          <h2 id="studynotion">StudyNotion</h2>
+          <p>An online learning platform where instructors publish courses and students browse and enroll.</p>
+          <div class="actions">
+            <a href="https://github.com/anshgupta-007/StudyFinal">View source on GitHub</a>
+            <a class="live" href="https://study-final.vercel.app/">Open live site</a>
+          </div>
+        </div>
+      </article>
+      <article aria-labelledby="codetest">
+        <img src="/project-codetest.jpg" alt="Live CodeTest dashboard with contest statistics and active contests">
+        <div class="copy">
+          <h2 id="codetest">CodeTest</h2>
+          <p>A timed programming contest platform with automated judging and live leaderboards. I contributed as a code tester.</p>
+          <div class="actions">
+            <a href="https://github.com/anshgupta-007/Code-Contest-Platform-CodeTest">View source on GitHub</a>
+            <a class="live" href="https://codetest-anshgupta.vercel.app/">Open live site</a>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
